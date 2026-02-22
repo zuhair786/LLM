@@ -1,0 +1,10 @@
+{
+  "simulation": "EMS.EMS_V4_GetAndSearchEntController",
+  "simulationId": "ems-v4-getandsearchentcontroller-20251206124343090",
+  "start": 1765025023628,
+  "description": "",
+  "scenarios": ["Create Application Token Scenario", "Get entitlements after create entitlement in V4", "Get entitlements one to ten scenario", "Create Entitlement for Get Entitlement From V4 Scenario", "Get ent by id after partial upgrade", "Partial Upgrade From V4_1 Scenario 2", "Get entitlement after full renewal scenario", "Get entitlements one to fifty scenario", "Get entitlements one to two scenario", "Full Renewal From V4_1 Scenario 2", "Get entitlements one to five scenario", "Get entitlements one to one scenario", "Get entitlements one to hundred scenario", "Get entitlements one to twenty five scenario"],
+  "assertions": [
+
+  ]
+}
